@@ -8,11 +8,7 @@
   --serif:"Literata",Georgia,"Times New Roman",serif;
   --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root{--surface-100:#0e1a26;--surface-200:#152433;--ink:#e8eef4;--muted:#a7b4c2;--hairline:#26384a;
-    --navy:#2a5a94;--on-navy:#ffffff;--brand:#7db2ea;--gold:#f2b705;--accent-text:#6fcfb8;--focus-ring:#f2b705;
-    --shadow-card:0 0 0 1px #7db2ea}
-}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -179,7 +175,7 @@ ul.plain li+li{margin-top:var(--space-3)}
 
 /* головна: горизонтальні блоки чергуються за кольором */
 :root{--tint-blue:#e8eff7;--tint-gold:#fcf4d6}
-@media (prefers-color-scheme:dark){:root{--tint-blue:#13263a;--tint-gold:#2a2410}}
+
 .home>section:nth-of-type(2){background:var(--tint-blue)}
 .home>section:nth-of-type(3){background:var(--tint-gold)}
 .home>section:nth-of-type(5){background:var(--tint-blue)}
