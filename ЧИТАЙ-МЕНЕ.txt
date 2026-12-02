@@ -2,7 +2,7 @@
 
 Як опублікувати на GitHub Pages
 1. Створіть акаунт на github.com і публічний репозиторій, наприклад bodnarchuk-history.
-2. Натисніть Add file > Upload files і перетягніть сюди ВМІСТ цієї папки (не саму папку): index.html, style.css, папки img і certificates та інші сторінки.
+2. Натисніть Add file > Upload files і перетягніть сюди ВМІСТ цієї папки (не саму папку): index.html, style.css, усі HTML-сторінки та ОБОВʼЯЗКОВО папки img (картинки й вишиванка) і awards. Папки перетягуйте цілком, інакше картинки не відобразяться.
 3. Settings > Pages > Branch: main, папка / (root) > Save.
 4. За 1-2 хвилини сайт відкриється за адресою https://ВАШ-ЛОГІН.github.io/bodnarchuk-history/
 5. Власний домен (.com.ua, .in.ua) додається в тому ж розділі Pages. Увімкніть Enforce HTTPS.
